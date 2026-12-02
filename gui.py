@@ -16,6 +16,9 @@ class Window(tk.Frame):
         master.title("FairShare")
         master.configure(bg=background)
         master.protocol("WM_DELETE_WINDOW", self.close)
+        master.bind("<Control-s>", lambda event: self.run(self.save))
+        if master.tk.call("tk", "windowingsystem") == "aqua":
+            master.bind("<Command-s>", lambda event: self.run(self.save))
         self.pack(fill="both", expand=True, padx=18, pady=14)
 
         header = tk.Frame(self, bg=background)
