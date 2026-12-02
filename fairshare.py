@@ -43,7 +43,7 @@ def today():
 
 def daysin(monthtyped):
     year, month = int(monthtyped[0:4]), int(monthtyped[5:7])
-    if month == 2 and year % 4 == 0:
+    if month == 2 and (year % 4 == 0 and year % 100 != 0 or year % 400 == 0):
         return 29
     return monthdays[month - 1]
 
