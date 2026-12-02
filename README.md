@@ -122,3 +122,20 @@ On Windows, use `py test_fairshare.py`.
 This builds a made-up house and runs through everything: amounts and dates, splitting costs, moving in and out, regular bills, search, settling up, saving and loading, the text menu, and the window. If anything gives the wrong answer, it stops and shows where. If tkinter isn't installed, the window test is skipped.
 
 At the end it prints a small table comparing the quick way of settling up with a brute-force search that always finds the fewest payments. It shows how often the quick way gets the best answer, and how long the slow way takes as the house gets bigger.
+
+## GenAI acknowledgement
+
+I used generative AI (Claude, made by Anthropic) as a helper on this project, as the module allows for the Git and GitHub work.
+
+What I used it for:
+
+- Talking through how to structure the code and name things clearly
+- Suggesting checks for bad input, like amounts, dates and damaged lines in the save file
+- Drafting tests and the README
+- Setting up the GitHub side: issues, branches, pull requests, the .gitignore and the release
+
+What I did myself:
+
+- Decided what the app should do and how the house rules work, such as splitting bills by days lived
+- Read, ran and tested every change before it was merged
+- Rewrote anything that didn't make sense to me, so I can explain all of the code
