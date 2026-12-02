@@ -56,7 +56,7 @@ Some Mac Pythons (Homebrew, for example) come without tkinter. If the window ver
 
 ### Using it
 
-The first time you open either version, it loads an example house so there's something to look at. In the text menu, type a number and press Enter. Press Enter on its own to accept the answer in [brackets]. In the window, fill in the boxes and click the buttons. Save before you close, or your changes are lost.
+The first time you open either version, it loads an example house so there's something to look at. In the text menu, type a number and press Enter. Press Enter on its own to accept the answer in [brackets]. In the window, fill in the boxes and click the buttons. Press Ctrl+S (Cmd+S on Mac) to save. If you close the window with unsaved changes, it asks whether to save first. The text menu asks the same thing when you quit.
 
 ## Files
 
