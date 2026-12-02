@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.DS_Store
+data/ledger.txt
+data/ledger.txt.broken
+data/payment_plan.csv

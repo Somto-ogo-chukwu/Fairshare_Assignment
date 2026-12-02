@@ -1,0 +1,32 @@
+member|1|Vanessa|2026-09-01|
+member|2|Dara|2026-09-01|
+member|3|Nsugbe|2026-09-01|
+expense|1|Big Tesco shop|8640|2026-09-02|Groceries|1|1:2880,2:2880,3:2880
+expense|2|Washing up liquid and sponges|675|2026-09-03|Household|3|1:225,2:225,3:225
+expense|3|Broadband September|3200|2026-09-05|Bills|2|1:1067,2:1067,3:1066
+expense|4|Pizza night|4197|2026-09-06|Takeaway|2|1:1399,2:1399,3:1399
+expense|5|Electric bill|11823|2026-09-12|Bills|3|1:3941,2:3941,3:3941
+expense|6|Milk and bread|410|2026-09-14|Groceries|3|2:205,3:205
+expense|7|Toilet roll 24 pack|1250|2026-09-18|Household|1|1:417,2:417,3:416
+expense|8|Aldi shop|5432|2026-09-21|Groceries|2|1:1811,2:1811,3:1810
+expense|9|Water bill|4680|2026-09-28|Bills|1|1:1560,2:1560,3:1560
+expense|10|Curry for Vanessa's birthday|6300|2026-09-30|Takeaway|2|1:2100,2:2100,3:2100
+expense|11|Broadband October|3200|2026-10-05|Bills|2|1:1067,2:1067,3:1066
+expense|12|Big Tesco shop|9215|2026-10-04|Groceries|2|1:3072,2:3072,3:3071
+expense|13|Bin bags|320|2026-10-07|Household|3|1:107,2:107,3:106
+expense|14|Gas bill|7460|2026-10-12|Bills|3|1:2487,2:2487,3:2486
+expense|15|Coffee beans|999|2026-10-13|Groceries|3|2:500,3:499
+expense|16|Taxi home from station|1840|2026-10-17|Transport|1|1:920,3:920
+expense|17|Lidl shop|4788|2026-10-19|Groceries|3|1:1596,2:1596,3:1596
+expense|18|New kettle|2499|2026-10-22|Household|2|1:833,2:833,3:833
+expense|19|Electric bill|13107|2026-10-26|Bills|3|1:4369,2:4369,3:4369
+expense|20|Takeaway burgers|3750|2026-10-31|Takeaway|3|2:1875,3:1875
+expense|21|Broadband November|3200|2026-11-05|Bills|2|1:1067,2:1067,3:1066
+expense|22|Council tax November|16000|2026-11-01|Bills|3|1:5334,2:5333,3:5333
+expense|23|Big Tesco shop|7864|2026-11-02|Groceries|1|1:2622,2:2621,3:2621
+expense|24|Cleaning spray and cloths|845|2026-11-03|Household|2|1:282,2:282,3:281
+expense|25|Heating oil top up|15000|2026-11-06|Bills|2|1:2500,2:5000,3:7500
+payment|2|1|4000|2026-10-01
+bill|Rent|165000|Rent|1
+bill|Broadband|3200|Bills|2
+bill|Council tax|14800|Bills|3
