@@ -9,6 +9,35 @@ There are two versions that share the same core:
 - a text menu you use in the terminal
 - a window version with buttons and lists
 
+## What it looks like
+
+The window version:
+
+![FairShare window version](docs/window.png)
+
+The text menu, settling up the example house:
+
+```
+FairShare for Vanessa's house.
+
+1. People
+2. Add a purchase
+3. See everything
+4. Search purchases
+5. Edit or delete a purchase
+6. Settle up
+7. Record a payment
+8. Spending by category
+9. Save
+10. Add a month of regular bills
+11. Change the regular bills
+Choose (0 to quit): 6
+  Vanessa pays Dara £112.74
+  Vanessa pays Nsugbe £101.08
+Save this plan as a CSV file? (y/n) [n]: n
+Has everyone paid? (y/n) [n]: n
+```
+
 ## What it can do
 
 - Add housemates, rename them, and record when they move in or out
