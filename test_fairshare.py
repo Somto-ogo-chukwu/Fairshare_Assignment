@@ -213,6 +213,11 @@ def windowtest():
     app.run(app.buy)
     assert house.balances() == {1: 2000, 2: -1000, 3: -1000}
 
+    app.receiptbox.selection_set(0)
+    gui.messagebox.askyesno = lambda *details: False
+    app.run(app.scrap)
+    assert app.status["text"] == "Kept it." and len(house.receipts) == 1
+
     app.run(app.settle)
     assert app.planbox.get(0) == "Vanessa pays Dara £10.00"
     app.run(app.allpaid)
