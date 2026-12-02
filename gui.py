@@ -1,4 +1,5 @@
 import tkinter as tk
+from tkinter import messagebox
 
 import fairshare
 from fairshare import Problem, pounds, today
@@ -14,6 +15,10 @@ class Window(tk.Frame):
         self.editing, self.bycost, self.boxes, self.shown = 0, False, {}, []
         master.title("FairShare")
         master.configure(bg=background)
+        master.protocol("WM_DELETE_WINDOW", self.close)
+        master.bind("<Control-s>", lambda event: self.run(self.save))
+        if master.tk.call("tk", "windowingsystem") == "aqua":
+            master.bind("<Command-s>", lambda event: self.run(self.save))
         self.pack(fill="both", expand=True, padx=18, pady=14)
 
         header = tk.Frame(self, bg=background)
@@ -281,6 +286,19 @@ class Window(tk.Frame):
         fairshare.save(self.house, self.path)
         self.master.title("FairShare")
         return f"Saved to {self.path}"
+
+    def close(self):
+        if self.master.title() == "FairShare (not saved)":
+            answer = messagebox.askyesnocancel("FairShare", "Save your changes before closing?")
+            if answer is None:
+                return
+            if answer:
+                try:
+                    self.save()
+                except Problem as problem:
+                    self.status["text"], self.status["fg"] = str(problem), red
+                    return
+        self.master.destroy()
 
 
 if __name__ == "__main__":
