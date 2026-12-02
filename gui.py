@@ -242,7 +242,11 @@ class Window(tk.Frame):
         return "Change what you need, then press Save purchase."
 
     def scrap(self):
-        del self.house.receipts[self.selected(self.receiptbox, self.shown, "a purchase")]
+        slip = self.selected(self.receiptbox, self.shown, "a purchase")
+        receipt = self.house.receipts[slip]
+        if not messagebox.askyesno("FairShare", f"Delete {receipt.description} ({pounds(receipt.cost)} on {receipt.date})?"):
+            return "Kept it."
+        del self.house.receipts[slip]
         return self.changed("Deleted.")
 
     def paidback(self):
