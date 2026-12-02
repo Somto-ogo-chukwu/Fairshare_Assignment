@@ -190,8 +190,12 @@ class Menu:
         if self.ask("1 edit, 2 delete", lambda answer: choose(answer, ["1", "2"])) == "1":
             self.form(slip)
         else:
-            del self.house.receipts[slip]
-            self.write("  Deleted.")
+            receipt = self.house.receipts[slip]
+            if self.yes(f"Delete {receipt.description} ({pounds(receipt.cost)} on {receipt.date})?"):
+                del self.house.receipts[slip]
+                self.write("  Deleted.")
+            else:
+                self.write("  Kept it.")
 
     def settle(self):
         transfers = fairshare.whopayswho(self.house.balances())
