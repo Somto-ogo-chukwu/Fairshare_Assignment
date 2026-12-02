@@ -65,6 +65,7 @@ The first time you open either version, it loads an example house so there's som
 | `fairshare.py` | The house rules: money, dates, splitting costs, balances, settling up, saving and loading. Both versions use it. |
 | `cli.py` | The text menu |
 | `gui.py` | The window version |
+| `test_fairshare.py` | Tests for both versions |
 | `data/sample_ledger.txt` | The example house loaded on first run |
 
 ## The data folder
@@ -80,3 +81,15 @@ Money is stored in whole pennies, so £86.40 is `8640`. That stops rounding erro
 If a line gets damaged, FairShare skips it, tells you which line it was, and keeps a copy of the original file as `ledger.txt.broken`.
 
 Your own ledger and payment plans are listed in `.gitignore`, so they never get uploaded.
+
+## Checking it works
+
+```
+python3 test_fairshare.py
+```
+
+On Windows, use `py test_fairshare.py`.
+
+This builds a made-up house and runs through everything: amounts and dates, splitting costs, moving in and out, regular bills, search, settling up, saving and loading, the text menu, and the window. If anything gives the wrong answer, it stops and shows where. If tkinter isn't installed, the window test is skipped.
+
+At the end it prints a small table comparing the quick way of settling up with a brute-force search that always finds the fewest payments. It shows how often the quick way gets the best answer, and how long the slow way takes as the house gets bigger.
