@@ -96,6 +96,7 @@ The first time you open either version, it loads an example house so there's som
 | `gui.py` | The window version |
 | `test_fairshare.py` | Tests for both versions |
 | `data/sample_ledger.txt` | The example house loaded on first run |
+| `CHANGELOG.md` | What changed in each release |
 
 ## The data folder
 
