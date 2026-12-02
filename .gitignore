@@ -4,3 +4,5 @@ __pycache__/
 data/ledger.txt
 data/ledger.txt.broken
 data/payment_plan.csv
+data/test_scratch.txt
+data/test_scratch.txt.broken
