@@ -57,3 +57,26 @@ Some Mac Pythons (Homebrew, for example) come without tkinter. If the window ver
 ### Using it
 
 The first time you open either version, it loads an example house so there's something to look at. In the text menu, type a number and press Enter. Press Enter on its own to accept the answer in [brackets]. In the window, fill in the boxes and click the buttons. Save before you close, or your changes are lost.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `fairshare.py` | The house rules: money, dates, splitting costs, balances, settling up, saving and loading. Both versions use it. |
+| `cli.py` | The text menu |
+| `gui.py` | The window version |
+| `data/sample_ledger.txt` | The example house loaded on first run |
+
+## The data folder
+
+When you save, everything goes into `data/ledger.txt`. Each line is one thing: a housemate, a purchase, a payment or a regular bill, with the parts separated by `|`. For example:
+
+```
+expense|1|Big Tesco shop|8640|2026-09-02|Groceries|1|1:2880,2:2880,3:2880
+```
+
+Money is stored in whole pennies, so £86.40 is `8640`. That stops rounding errors from creeping in.
+
+If a line gets damaged, FairShare skips it, tells you which line it was, and keeps a copy of the original file as `ledger.txt.broken`.
+
+Your own ledger and payment plans are listed in `.gitignore`, so they never get uploaded.
