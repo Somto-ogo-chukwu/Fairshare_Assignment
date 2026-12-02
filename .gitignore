@@ -228,3 +228,10 @@ data/ledger.txt.broken
 data/payment_plan.csv
 data/test_scratch.txt
 data/test_scratch.txt.broken
+
+# Operating system and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
