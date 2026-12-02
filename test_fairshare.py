@@ -64,6 +64,7 @@ def amountsanddates():
         assert words in complaint(lambda: fairshare.price(typed))
 
     assert fairshare.readdate("2024-02-29") == "2024-02-29"
+    assert fairshare.daysin("2000-02") == 29 and fairshare.daysin("2100-02") == 28 and fairshare.daysin("2026-02") == 28
     for when, words in [("31/01/2026", "look like"), ("2026-02-29", "real date"), ("2099-01-01", "future")]:
         assert words in complaint(lambda: fairshare.readdate(when))
 
