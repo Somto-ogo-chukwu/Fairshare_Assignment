@@ -183,7 +183,9 @@ def textmenu():
 
     typeinto(["5", "1", "1", "Gift", "10", "", "", "1", "1 2", "y", "3", "4", "y", "4", "6", "0", "n"], house)
     assert house.receipts[1].shares == {1: 400, 2: 600}
-    typeinto(["5", "1", "2", "0", "n"], house)
+    typeinto(["5", "1", "2", "n", "0", "n"], house)
+    assert list(house.receipts) == [1]
+    typeinto(["5", "1", "2", "y", "0", "n"], house)
     assert house.receipts == {}
 
     house.buy("Shop", 3000, "2026-06-01", "Groceries", 1, fairshare.divvy(3000, everyone([1, 2, 3])))
